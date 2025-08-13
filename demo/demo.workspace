@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="demo" Database="" Version="10.0.0">
+  <Project Name="HelloWorld" Path="HelloWorld/HelloWorld.project" Active="No"/>
+  <Project Name="io" Path="io/io.project" Active="No"/>
+  <Project Name="namespace" Path="namespace/namespace.project" Active="No"/>
+  <Project Name="if_test" Path="if_test/if_test.project" Active="No"/>
+  <Project Name="struct_demo" Path="struct_demo/struct_demo.project" Active="No"/>
+  <Project Name="extern_demo" Path="extern_demo/extern_demo.project" Active="No"/>
+  <Project Name="using_demo" Path="using_demo/using_demo.project" Active="No"/>
+  <Project Name="clang_test" Path="clang_test/clang_test.project" Active="No"/>
+  <Project Name="integral_demo" Path="integral_demo/integral_demo.project" Active="No"/>
+  <Project Name="array_demo" Path="array_demo/array_demo.project" Active="No"/>
+  <Project Name="C_string" Path="C_string/C_string.project" Active="No"/>
+  <Project Name="multi_array" Path="multi_array/multi_array.project" Active="No"/>
+  <Project Name="vector_demo" Path="vector_demo/vector_demo.project" Active="No"/>
+  <Project Name="string" Path="string/string.project" Active="No"/>
+  <Project Name="lvalue_rvalue" Path="lvalue_rvalue/lvalue_rvalue.project" Active="No"/>
+  <Project Name="sentence" Path="sentence/sentence.project" Active="No"/>
+  <Project Name="function_demo" Path="function_demo/function_demo.project" Active="No"/>
+  <Project Name="main_demo" Path="main_demo/main_demo.project" Active="No"/>
+  <Project Name="reload_demo" Path="reload_demo/reload_demo.project" Active="No"/>
+  <Project Name="inside_demo" Path="inside_demo/inside_demo.project" Active="No"/>
+  <Project Name="const_demo" Path="const_demo/const_demo.project" Active="No"/>
+  <Project Name="fun_point" Path="fun_point/fun_point.project" Active="No"/>
+  <Project Name="test_01" Path="test_01/test_01.project" Active="No"/>
+  <Project Name="deep_io" Path="deep_io/deep_io.project" Active="No"/>
+  <Project Name="file_demo" Path="file_demo/file_demo.project" Active="No"/>
+  <Project Name="string_stream" Path="string_stream/string_stream.project" Active="No"/>
+  <Project Name="RAM_demo" Path="RAM_demo/RAM_demo.project" Active="No"/>
+  <Project Name="iterator" Path="iterator/iterator.project" Active="No"/>
+  <Project Name="contain" Path="contain/contain.project" Active="No"/>
+  <Project Name="adapt_demo" Path="adapt_demo/adapt_demo.project" Active="No"/>
+  <Project Name="algorithm_demo" Path="algorithm_demo/algorithm_demo.project" Active="No"/>
+  <Project Name="lambda_demo" Path="lambda_demo/lambda_demo.project" Active="No"/>
+  <Project Name="ranges_demo" Path="ranges_demo/ranges_demo.project" Active="No"/>
+  <Project Name="method" Path="method/method.project" Active="No"/>
+  <Project Name="operator_demo" Path="operator_demo/operator_demo.project" Active="Yes"/>
+  <Project Name="inherit_demo" Path="inherit_demo/inherit_demo.project" Active="No"/>
+  <Project Name="template_demo" Path="template_demo/template_demo.project" Active="No"/>
+  <Project Name="other_demo" Path="other_demo/other_demo.project" Active="No"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug" Selected="yes">
+      <Environment/>
+      <Project Name="HelloWorld" ConfigName="Debug"/>
+      <Project Name="io" ConfigName="Debug"/>
+      <Project Name="namespace" ConfigName="Debug"/>
+      <Project Name="if_test" ConfigName="Debug"/>
+      <Project Name="struct_demo" ConfigName="Debug"/>
+      <Project Name="extern_demo" ConfigName="Debug"/>
+      <Project Name="using_demo" ConfigName="Debug"/>
+      <Project Name="clang_test" ConfigName="Debug"/>
+      <Project Name="integral_demo" ConfigName="Debug"/>
+      <Project Name="array_demo" ConfigName="Debug"/>
+      <Project Name="C_string" ConfigName="Debug"/>
+      <Project Name="multi_array" ConfigName="Debug"/>
+      <Project Name="vector_demo" ConfigName="Debug"/>
+      <Project Name="string" ConfigName="Debug"/>
+      <Project Name="lvalue_rvalue" ConfigName="Debug"/>
+      <Project Name="sentence" ConfigName="Debug"/>
+      <Project Name="function_demo" ConfigName="Debug"/>
+      <Project Name="main_demo" ConfigName="Debug"/>
+      <Project Name="reload_demo" ConfigName="Debug"/>
+      <Project Name="inside_demo" ConfigName="Debug"/>
+      <Project Name="const_demo" ConfigName="Debug"/>
+      <Project Name="fun_point" ConfigName="Debug"/>
+      <Project Name="test_01" ConfigName="Debug"/>
+      <Project Name="deep_io" ConfigName="Debug"/>
+      <Project Name="file_demo" ConfigName="Debug"/>
+      <Project Name="string_stream" ConfigName="Debug"/>
+      <Project Name="RAM_demo" ConfigName="Debug"/>
+      <Project Name="iterator" ConfigName="Debug"/>
+      <Project Name="contain" ConfigName="Debug"/>
+      <Project Name="adapt_demo" ConfigName="Debug"/>
+      <Project Name="algorithm_demo" ConfigName="Debug"/>
+      <Project Name="lambda_demo" ConfigName="Debug"/>
+      <Project Name="ranges_demo" ConfigName="Debug"/>
+      <Project Name="method" ConfigName="Debug"/>
+      <Project Name="operator_demo" ConfigName="Debug"/>
+      <Project Name="inherit_demo" ConfigName="Debug"/>
+      <Project Name="template_demo" ConfigName="Debug"/>
+      <Project Name="other_demo" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Release" Selected="yes">
+      <Environment/>
+      <Project Name="HelloWorld" ConfigName="Release"/>
+      <Project Name="io" ConfigName="Release"/>
+      <Project Name="namespace" ConfigName="Release"/>
+      <Project Name="if_test" ConfigName="Release"/>
+      <Project Name="struct_demo" ConfigName="Release"/>
+      <Project Name="extern_demo" ConfigName="Release"/>
+      <Project Name="using_demo" ConfigName="Release"/>
+      <Project Name="clang_test" ConfigName="Release"/>
+      <Project Name="integral_demo" ConfigName="Release"/>
+      <Project Name="array_demo" ConfigName="Release"/>
+      <Project Name="C_string" ConfigName="Release"/>
+      <Project Name="multi_array" ConfigName="Release"/>
+      <Project Name="vector_demo" ConfigName="Release"/>
+      <Project Name="string" ConfigName="Release"/>
+      <Project Name="lvalue_rvalue" ConfigName="Release"/>
+      <Project Name="sentence" ConfigName="Release"/>
+      <Project Name="function_demo" ConfigName="Release"/>
+      <Project Name="main_demo" ConfigName="Release"/>
+      <Project Name="reload_demo" ConfigName="Release"/>
+      <Project Name="inside_demo" ConfigName="Release"/>
+      <Project Name="const_demo" ConfigName="Release"/>
+      <Project Name="fun_point" ConfigName="Release"/>
+      <Project Name="test_01" ConfigName="Release"/>
+      <Project Name="deep_io" ConfigName="Release"/>
+      <Project Name="file_demo" ConfigName="Release"/>
+      <Project Name="string_stream" ConfigName="Release"/>
+      <Project Name="RAM_demo" ConfigName="Release"/>
+      <Project Name="iterator" ConfigName="Release"/>
+      <Project Name="contain" ConfigName="Release"/>
+      <Project Name="adapt_demo" ConfigName="Release"/>
+      <Project Name="algorithm_demo" ConfigName="Release"/>
+      <Project Name="lambda_demo" ConfigName="Release"/>
+      <Project Name="ranges_demo" ConfigName="Release"/>
+      <Project Name="method" ConfigName="Release"/>
+      <Project Name="operator_demo" ConfigName="Release"/>
+      <Project Name="inherit_demo" ConfigName="Release"/>
+      <Project Name="template_demo" ConfigName="Release"/>
+      <Project Name="other_demo" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>
